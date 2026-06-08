@@ -1,0 +1,517 @@
+    {
+      "heading": "G9_Finding the equation of a line",
+  "topics": [
+    {
+      "heading": "Finding the equation of a line",
+      "questions": [
+
+ 
+ 
+  {
+    "questionNo": 1,
+    "question": [
+      "If we know the gradient (m) and the y-intercept (c) of a straight line, we can immediately write its rule by substituting them into the gradient-intercept form, y = mx + c. State the rule for a line where m = 4 and c = -7.",
+      "<br>The rule is y = ______x - ______."
+    ],
+    "input": ["", ""],
+    "answer": ["4", "7"]
+  },
+   {
+    "questionNo": 2,
+    "question": [
+      "State the rule in gradient-intercept form for a straight line that has a gradient of -",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "5"
+        }
+      },
+      " and a y-intercept of (0, 6)."
+    ],
+    "options": [
+      [
+        "y = 6x - ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "1",
+            "denominator": "5"
+          }
+        }
+      ],
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "5"
+          }
+        },
+        " + 6"
+      ],
+      [
+        "y = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "5"
+          }
+        },
+        " - 6"
+      ],
+      "y = -5x + 6"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "If the y-intercept is unknown, we can find it by substituting a known coordinate point into the rule. A line has a gradient m = 3 and passes through the point (4, 15). Find the value of c.",
+      "<br>The value of c is ______."
+    ],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A straight line has a gradient m = -4 and passes through the coordinate point (-3, 7). Determine the exact value of the y-intercept (c)."
+    ],
+    "options": [
+      "c = 19",
+      "c = -5",
+      "c = -19",
+      "c = 5"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A line has a fractional gradient of m = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "3"
+        }
+      },
+      " and passes precisely through the point (6, 10). Find the constant term c.",
+      "<br>The value of c is ______."
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A horizontal line has a gradient m = 0. If this line passes through the point (-8, 15), what is the value of the y-intercept (c)?"
+    ],
+    "options": [
+      "c = -8",
+      "c = 0",
+      "c = 15",
+      "c = -15"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "To find the equation of a line containing two points, first find the gradient, then substitute one of the points to find c. Find the equation of the line passing through (2, 5) and (4, 13)."
+    ],
+    "options": [
+      "y = 4x - 3",
+      "y = 4x + 3",
+      "y = 8x - 11",
+      [
+        "y = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "4"
+          }
+        },
+        " + 4.5"
+      ]
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A straight line passes through the points (-3, 8) and (0, -4). What is the exact equation of this line in gradient-intercept form?",
+      "<br>The equation is y = -______x - ______."
+    ],
+    "input": ["", ""],
+    "answer": ["4", "4"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Find the equation of the straight line joining the coordinate points (-2, -7) and (3, 8)."
+    ],
+    "options": [
+      "y = -3x - 13",
+      "y = 3x - 1",
+      "y = 3x + 1",
+      [
+        "y = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "3"
+          }
+        },
+        " - 7"
+      ]
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "An alternative method to finding the equation is using the point-gradient formula: y - y₁ = m(x - x₁). Using this formula, find the equation of the line with gradient m = 5 that passes through (4, -3)."
+    ],
+    "options": [
+      "y = 5x - 23",
+      "y = 5x + 17",
+      "y = 5x - 3",
+      "y = 5x + 23"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Use the point-gradient formula to find the y-intercept (c) of a line that has a gradient of ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "-3",
+          "denominator": "4"
+        }
+      },
+      " and passes through the point (8, 2).",
+      "<br>The value of c is ______."
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A straight line has an x-intercept of (4, 0) and a y-intercept of (0, 12). What is the correct equation for this line?"
+    ],
+    "options": [
+      "y = 3x + 12",
+      "y = -3x + 12",
+      [
+        "y = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "3"
+          }
+        },
+        " + 12"
+      ],
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "3"
+          }
+        },
+        " + 4"
+      ]
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A straight line passes through the origin and the coordinate point (5, -20). What is the exact equation of this line?"
+    ],
+    "options": [
+      "y = -4x",
+      "y = 4x",
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "4"
+          }
+        }
+      ],
+      "y = -20x + 5"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Find the equation of a vertical line that passes precisely through the coordinate point (-10, 25)."
+    ],
+    "options": [
+      "y = 25",
+      "y = -10x + 25",
+      "x = 25",
+      "x = -10"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "You find that the equation of a line is y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "x",
+          "denominator": "3"
+        }
+      },
+      " + 4. How is this exact same equation written in general form (ax + by + d = 0)?"
+    ],
+    "options": [
+      "x - 3y + 12 = 0",
+      "x + 3y - 12 = 0",
+      "3x - y + 4 = 0",
+      "x - 3y + 4 = 0"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A cricket batting coach charges a fixed assessment fee to analyse a player's kinematic chain, plus an hourly coaching rate. For 2 hours of coaching, the total bill is $130. For 5 hours of coaching, the total bill is $280. Let Cost be y and hours be x. What is the linear equation that models this pricing?"
+    ],
+    "options": [
+      "y = 65x",
+      "y = 50x + 30",
+      "y = 30x + 50",
+      "y = 56x"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "An audiophile is assembling a custom speaker enclosure. They start with an initial 10 millimetres of acoustic foam lining. They then add additional sheets, increasing the total thickness at a constant rate of 3 millimetres per layer. Let total thickness be 'T' and layers be 'L'. What is the exact mathematical rule for the foam's thickness?",
+      "<br>The rule is T = ______L + ______."
+    ],
+    "input": ["", ""],
+    "answer": ["3", "10"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Two points lie on a perfectly flat vehicle test track: (4, 15) and (18, 15). What is the linear equation that connects these two points?"
+    ],
+    "options": [
+      "y = 4x + 15",
+      "y = 15x",
+      "y = 15",
+      "x = 15"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "We are given the linear equation 2x - 5y + 20 = 0. By rearranging this into gradient-intercept form, what is the value of the y-intercept (c)?",
+      "<br>The value of c is ______."
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A line passes through the coordinate point (-6, 0) and has a gradient of -",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "2"
+        }
+      },
+      ". What is the correct equation for this line?"
+    ],
+    "options": [
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "2"
+          }
+        },
+        " - 3"
+      ],
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "2"
+          }
+        },
+        " + 3"
+      ],
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "2"
+          }
+        },
+        " - 6"
+      ],
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "2"
+          }
+        },
+        " + 6"
+      ]
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "A straight line is known to have a gradient of -5 and crosses the vertical axis at a y-intercept of (0, 20). By first writing its equation, determine the exact coordinates of its x-intercept."
+    ],
+    "options": [
+      "(-4, 0)",
+      "(4, 0)",
+      "(5, 0)",
+      "(-5, 0)"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "A line passes perfectly through the points (2, -2) and (6, 6). By first finding the complete equation of this line, determine the coordinates of BOTH its x-intercept and its y-intercept."
+    ],
+    "options": [
+      "x-intercept = (3, 0), y-intercept = (0, -6)",
+      "x-intercept = (-3, 0), y-intercept = (0, 6)",
+      "x-intercept = (6, 0), y-intercept = (0, -3)",
+      "x-intercept = (-6, 0), y-intercept = (0, 3)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "A student is trying to find the equation of a straight line. They know the equation is in the form y = mx + 10, but they do not know the gradient. If they are told the line passes precisely through the point (4, 30), what is the value of m?",
+      "<br>The value of m is ______."
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "A line is defined by the incomplete rule y = mx - 6. Find the exact numerical value of m if the line passes through the x-axis at exactly x = 18."
+    ],
+    "options": [
+      "-3",
+      "3",
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "1",
+            "denominator": "3"
+          }
+        }
+      ],
+      [
+        "-",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "1",
+            "denominator": "3"
+          }
+        }
+      ]
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "A straight line has the incomplete rule y = 4x + c. We know the line passes through Point A (2, 11) and Point B (5, 23). If you substitute Point A to find c, and then separately substitute Point B to find c, what will you discover?"
+    ],
+    "options": [
+      "Point A gives c = 3, and Point B gives c = 3, because the constant must be identical for any point on the same line.",
+      "Point A gives c = 3, but Point B gives c = 7, showing the line is curved.",
+      "You must add the two values of c together to find the true intercept.",
+      "You cannot use Point B to find the intercept."
+    ],
+    "answer": 0
+  },
+  {
+  "questionNo": 26,
+  "question": [
+    "A straight line passes directly through the origin (0, 0) and an unknown coordinate point labeled as (u, v). Which of the following is the correct mathematical equation for this line in terms of the variables u and v?"
+  ],
+  "options": [
+    "y = (u ÷ v)x",
+    "y = (v ÷ u)x",
+    "y = vx + u",
+    "y = ux + v"
+  ],
+  "answer": 1
+},
+  {
+    "questionNo": 27,
+    "question": [
+      "A high-performance 5G signal balloon takes off from a raised launching mast that is exactly 20 metres above the flat ground. Its flight path rises 15 metres vertically for every 3 metres it travels horizontally to the east. If the ground represents the x-axis, what is the exact equation of its linear flight path?",
+      "<br>The equation is y = ______x + ______."
+    ],
+    "input": ["", ""],
+    "answer": ["5", "20"]
+  },
+  {
+    "questionNo": 28,
+    "question": [
+      "A professional tablet is left running a heavy application, and its battery capacity is draining at a constant linear rate. After 2 hours, the remaining capacity is 7000 mAh. After 5 hours, the remaining capacity is 4000 mAh. By first finding the linear rule, state the initial fully-charged capacity of the tablet before the application was started.",
+      "<br>The initial capacity was ______ mAh."
+    ],
+    "input": [""],
+    "answer": ["9000"]
+  }
+
+
+
+]
+
+
+    }
+  ]
+}
